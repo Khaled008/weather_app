@@ -5,7 +5,7 @@ import 'package:weather_app/models/weather_model.dart';
 class WeatherService {
   final Dio dio;
   final String baseUrl = 'https://api.weatherapi.com/v1';
-  final String apiKey = '88d4787323864d9c811190715251109';
+  final String apiKey = '';
 
   WeatherService(this.dio);
 
